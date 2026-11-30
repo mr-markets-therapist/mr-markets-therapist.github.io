@@ -4,86 +4,95 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mr. Market's Therapist</title>
-<meta name="description" content="Kristof's notes on markets, the economy, AI tools and style. Plain words, real numbers.">
+<meta name="description" content="Kristof's calm notes on markets, the economy, AI tools and style. Plain words, real numbers.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans+Condensed:wght@700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Playfair+Display:ital,wght@0,700;0,800;1,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="top band"><div class="wrap">
-  <a class="logo" href="index.html"><i></i>Mr. Market's Therapist</a>
-  <nav><a href="index.html#writing">Writing</a><a href="index.html#topics">Topics</a><a href="about.html">About</a></nav>
-</div></header>
+<div class="page">
+<header>
+  <div class="strip"><span>Monday, 30 November 2026</span><span>Bratislava edition</span><span>Vol. 1 · No. 1</span><span>Price: free (Mr. Market charges extra)</span></div>
+  <a class="nameplate mask" href="index.html"><span>Mr. Market's Therapist</span></a>
+  <p class="motto rise"><span>Calm notes on markets, money, AI and style</span><span>by Kristof</span></p>
+  <nav class="sections" aria-label="Sections">
+    <button type="button" data-filter="all" aria-pressed="true">Front page</button>
+    <button type="button" data-filter="markets" aria-pressed="false">Markets</button>
+    <button type="button" data-filter="macro" aria-pressed="false">Macro</button>
+    <button type="button" data-filter="ai" aria-pressed="false">AI &amp; Tools</button>
+    <button type="button" data-filter="style" aria-pressed="false">Style</button>
+    <a href="about.html">About</a>
+  </nav>
+</header>
 
 <main>
-<section class="band"><div class="wrap">
-  <div class="hero">
-    <div>
-      <p class="kicker">Latest · 30 November 2026 · Markets · by Kristof</p>
-      <h1>TSMC's sales hit a record. Its stock fell 25%.</h1>
-      <p class="dek">The world's chip factory just had its biggest month ever, yet the shares dropped from $486 to $366 in eight weeks. Is that a bargain, or is the market seeing something the sales figures don't show yet?</p>
-      <a class="btn" href="research/tsmc.html">Read the analysis</a>
+<section class="front" aria-label="Lead story">
+  <article class="lead">
+    <p class="kicker rise">Markets · Semiconductors</p>
+    <h1 class="headline"><a href="tsmc.html"><span class="mask"><span>TSMC's sales hit a record.</span></span><span class="mask"><span>Its stock fell 25%.</span></span></a></h1>
+    <p class="dek rise">The world's chip factory just had its biggest month ever, yet the shares fell from $486 to $366 in eight weeks. Bargain, or is the market seeing something the sales figures don't show yet?</p>
+    <p class="byline rise">By Kristof · 30 November 2026 · 6 min read</p>
+    <div class="cols2 rise">
+      <p>In the AI gold rush, TSMC sells the shovels. October revenue jumped 59.7% from a year earlier to a monthly record, and management now expects 2026 revenue to grow about 44% in dollars.</p>
+      <p>The fall came from outside the company: a sell-off in AI stocks, turmoil at Nvidia, new US rules on chips for China and the worst week for Taiwan's market since 1990. So is it on sale? Not quite yet. At $366 the five-year double needs nearly everything to go right.</p>
     </div>
-    <div class="stats">
-      <div><b class="num down">−24.7%</b><span>from the 5 Oct record close</span></div>
-      <div><b class="num up">+59.7%</b><span>October revenue vs a year ago</span></div>
-      <div><b class="num">15.6×</b><span>price to 2027 profit forecast</span></div>
-      <div><b class="num">18×</b><span>its own 5-year average</span></div>
-    </div>
-  </div>
-  <div class="chartbox">
-    <p>TSMC (NYSE: TSM), weekly closing price, June 2025 to 30 November 2026</p>
-    <div class="fig"><svg class="tsm" role="img" aria-label="TSMC share price rose from about $205 in June 2025 to a record $485.80 on 5 October 2026, then fell to $365.85 by 30 November 2026"></svg></div>
-  </div>
-</div></section>
+    <a class="more rise" href="tsmc.html">Read the full analysis</a>
+    <figure class="rise">
+      <div class="fig"><svg class="tsm" role="img" aria-label="TSMC share price from June 2025 to 30 November 2026: a climb from about $205 to a record $485.80 on 5 October 2026, then a fall to $365.85"></svg></div>
+      <figcaption>TSMC (NYSE: TSM), weekly closing price in US dollars. Source: Financial Modeling Prep.</figcaption>
+    </figure>
+  </article>
 
-<section class="band" id="writing"><div class="wrap">
-  <h2>Latest writing</h2>
-  <div class="list">
-    <div class="row">
-      <span class="num note">30 Nov 2026</span>
-      <div><a class="title" href="research/tsmc.html">TSMC: record sales, falling price. Is the shovel seller on sale?</a><p>Reverse DCF, the 5-year double test and a moat map of the company that makes almost every advanced AI chip.</p></div>
-      <span class="tag live">Markets</span>
-    </div>
-    <div class="row">
-      <span class="note">In the works</span>
-      <div><span class="title">How AI agent skills work, and why Anthropic says build skills, not agents</span><p>What a skill actually is, how I built my own stock-analysis skill, and the security checks before installing someone else's.</p></div>
-      <span class="tag">AI</span>
-    </div>
-    <div class="row">
-      <span class="note">In the works</span>
-      <div><span class="title">Who is paying for the AI build-out?</span><p>Following the debt behind the data centres: which companies borrow, how much, and what it costs them.</p></div>
-      <span class="tag">Macro</span>
-    </div>
-    <div class="row">
-      <span class="note">In the works</span>
-      <div><span class="title">The brands I actually wear, and why</span><p>What holds up after a year of wear, what is worth the price, and what is mostly logo.</p></div>
-      <span class="tag">Style</span>
-    </div>
-  </div>
-  <p class="note">"In the works" marks planned pieces. Only published ones are linked.</p>
-</div></section>
+  <aside class="side">
+    <p class="box-title rise">By the numbers</p>
+    <div class="fact rise"><b class="down" data-count="24.7" data-dec="1" data-pre="−" data-suf="%">−24.7%</b><span>from the record close on 5 October</span></div>
+    <div class="fact rise"><b data-count="59.7" data-dec="1" data-pre="+" data-suf="%">+59.7%</b><span>October revenue vs a year ago</span></div>
+    <div class="fact rise"><b data-count="15.6" data-dec="1" data-suf="×">15.6×</b><span>price to 2027 profit forecast</span></div>
+    <div class="fact rise"><b data-count="18" data-suf="×">18×</b><span>its own five-year average</span></div>
+    <p class="quote rise">"Mr. Market is moody. You don't have to be."<small>The house rule of this paper</small></p>
+    <p class="box-title rise" style="margin-top:22px">The verdict</p>
+    <p class="rise" style="margin:0;font-size:17px">Wait. Start buying below <strong>$340</strong>, add below <strong>$300</strong>. Fair value $385–420.</p>
+  </aside>
+</section>
 
-<section class="band alt" id="topics"><div class="wrap">
-  <h2>What I write about</h2>
-  <div class="cols topics">
-    <div><div class="big num">P/E</div><h3>Markets</h3><p>How I value a stock: what the price already expects, the 5-year double test (14.9% a year), and a moat map of what protects the business.</p></div>
-    <div><div class="big num">%</div><h3>Macro</h3><p>Rates, debt and money flows, and what they mean for people who just want their savings to grow.</p></div>
-    <div><div class="big num">&lt;/&gt;</div><h3>AI &amp; tools</h3><p>How agents and skills work, the ones I build and use, and what is hype versus what saves real hours.</p></div>
-    <div><div class="big num">Fit</div><h3>Style</h3><p>Brands I like to wear, what lasts, and what the price tag is really paying for.</p></div>
-  </div>
-</div></section>
+<section class="grid" id="stories" aria-label="More stories">
+  <article class="story" data-topic="markets">
+    <p class="kicker">Markets · How-to</p>
+    <h3>How I decide if a stock can double in five years</h3>
+    <p>Six questions, one number to beat: 14.9% a year. The method behind every company piece here.</p>
+    <a class="cover" href="method.html" aria-label="Read: How I decide if a stock can double in five years"></a>
+  </article>
+  <article class="story soon" data-topic="ai">
+    <p class="kicker">AI &amp; Tools</p>
+    <h3>How AI agent skills work, and why Anthropic says build skills, not agents</h3>
+    <p>What a skill is, how I built my own stock analyst, and the checks before installing anyone else's.</p>
+    <span class="stamp">Coming soon</span>
+  </article>
+  <article class="story soon" data-topic="macro">
+    <p class="kicker">Macro</p>
+    <h3>Who is paying for the AI build-out?</h3>
+    <p>Following the debt behind the data centres: who borrows, how much, and what it costs them.</p>
+    <span class="stamp">Coming soon</span>
+  </article>
+  <article class="story soon" data-topic="style">
+    <p class="kicker">Style</p>
+    <h3>The brands I actually wear, and why</h3>
+    <p>What holds up after a year, what is worth the price, and what is mostly logo.</p>
+    <span class="stamp">Coming soon</span>
+  </article>
+  <p class="empty" hidden>Nothing in this section yet. It's in the works.</p>
+</section>
 
-<section class="band"><div class="wrap">
-  <h2>Why "Mr. Market's Therapist"</h2>
-  <p class="dek" style="margin-top:0">Benjamin Graham described the market as Mr. Market: a moody business partner, euphoric one week and in despair the next. You don't have to take his offers. This is the calm session on the couch: mostly markets, and everything else I'm curious about. <a href="about.html">More about me</a>.</p>
-</div></section>
+<section class="note-band" aria-label="Editor's note">
+  <p class="statement">Benjamin Graham called the market Mr. Market: a moody partner who is euphoric one week and in despair the next. You never have to take his offers. This paper is the calm session on the couch.</p>
+  <p class="sig">Editor's note · <a href="about.html">About Kristof</a></p>
+</section>
 </main>
 
-<footer class="band"><div class="wrap">
-  <span>© 2026 Mr. Market's Therapist by Kristof. Personal writing; nothing here is investment advice.</span>
-  <span>Sources are listed at the end of every piece.</span>
-</div></footer>
-<script src="assets/chart.js"></script>
+<footer><span>© 2026 Mr. Market's Therapist, by Kristof. Personal writing; nothing here is investment advice.</span><span>Sources are listed at the end of every piece.</span></footer>
+</div>
+<script src="chart.js"></script>
+<script src="site.js"></script>
 </body>
 </html>
